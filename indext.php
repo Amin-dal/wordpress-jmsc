@@ -1,3 +1,3 @@
 <?php
-echo "Hello Amin";
+echo "Hello Amin Dal";
 ?>
